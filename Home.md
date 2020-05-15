@@ -6,3 +6,6 @@ Det som behövs är:
 * Ett enda github-konto, mitt
 * Vi kör alltid på min VS Code via Skype och Live Share
 * Ni turas om att hantera tangentbordet.
+
+En av er kan köra mot min dator.
+Eventuellt kan alla programmera samtidigt, vi får undersöka om det går.
