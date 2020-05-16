@@ -1,4 +1,5 @@
 Vi kommer att enbart köra på min maskin hädanefter.
+För att slippa strul.
 Orsaken är att det är tidsödande att få igång era maskiner.
 På så sätt hoppas jag att det blir mera programmering!
 
